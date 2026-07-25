@@ -1,0 +1,6 @@
+{
+  "name": "KudiTrust",
+  "description": "Financial platform for merchants offering Trust Score tracking, micro-loans, Ajo savings circles, business profit tracking, and secure agent reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
